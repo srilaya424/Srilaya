@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="task.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cal">
+            <form >
+                <div class="display">
+                    <input type="text" name="display" disabled>
+                </div>
+                <div>
+                    <input type="button" value="1" class="num" onclick="display.value +='1'">
+                    <input type="button" value="2" class="num" onclick="display.value +='2'">
+                    <input type="button" value="3" class="num" onclick="display.value +='3'">
+                    <input type="button" value="+" class="symbol"  onclick="display.value +='+'">
+                </div>
+                <div>
+                    <input type="button" value="4" class="num" onclick="display.value +='4'">
+                    <input type="button" value="5" class="num" onclick="display.value +='5'">
+                    <input type="button" value="6" class="num" onclick="display.value +='6'">
+                    <input type="button" value="-" class="symbol"  onclick="display.value +='-'">
+                </div>
+                <div>
+                    <input type="button" value="7" class="num" onclick="display.value +='7'">
+                    <input type="button" value="8" class="num" onclick="display.value +='8'">
+                    <input type="button" value="9" class="num" onclick="display.value +='9'">
+                    <input type="button" value="*" class="symbol"  onclick="display.value +='*'">
+                </div>
+                <div>
+                    <input type="button" value="%" class="num" on-click="display.value +='%'">
+                    <input type="button" value="0" class="num" onclick="display.value +='0'">
+                    <input type="button" value="." class="num" onclick="display.value +='.'">
+                    <input type="button" value="/" class="symbol"  onclick="display.value +='/'">
+                </div>
+                <div>
+                    <input type="button" value="clear" class="del" onclick="display.value=display.value.toString().slice(0,-1)">
+                    <input type="button" value="=" class="equal" onclick="display.value = eval(display.value)">
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

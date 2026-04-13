@@ -1,0 +1,454 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 1000PX;
+    background-color: wheat;
+}
+header{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(5, 5, 5);
+    display: flex;
+    color: white;
+    /* position: absolute; */
+    position: sticky;
+    top: 0px;
+    
+}
+#h1{
+    width: 20%;
+    height: 40px;
+    background-color: rgb(5, 5, 5);
+    color: white;
+    padding-top: 10px;
+    
+}
+h2{
+   
+    width: 20%;
+    height: 50px;
+    background-color: rgb(5, 5, 5);
+    left: 100px;
+
+}
+a{
+    width: 100px;
+    height: 30px;
+    text-decoration: none;
+    color: white;
+}
+#h2{
+    background-color: rgb(5, 5, 5);
+    text-align: center;
+    /* padding-left: ; */
+    padding-top: 30px;
+    margin: 0px 90px;
+    position: relative;
+    left:400px;
+
+}
+#h3{
+     width: 80px;
+    height: 30px;
+    background-color: rgb(5, 5, 5);
+    text-align: center;
+    /* padding-left: ; */
+    padding-top: 30px;
+    margin: 0px 90px;
+    position: relative;
+    left: 300px;
+}
+
+#h4{
+    width: 80px;
+    height: 30px;
+    background-color: rgb(5, 5, 5);
+    text-align: center;
+    /* padding-left: 500px; */
+padding-top: 30px;
+margin: 0px 90px;
+position: relative;
+left: 220px;
+
+}
+nav{
+    width: 100%;
+    height: 250px;
+    /* background-color: blue; */
+    text-align: center;
+}
+#shop{
+    text-align: center;
+    margin: 0px 0px;
+}
+div{
+      width: 200px;
+    height: 50px;
+    background-color: white;
+    display: inline-block;
+    color: black;
+    text-align: center;
+    padding-top: 18px;
+    border-radius: 20px;
+    margin: 40px 60px;
+
+}
+/*  men section */
+/* #men{
+    width: 80%;
+    height: 0px;
+    text-align: center;
+    background-color: blueviolet;
+} */
+#menparent{
+    margin: 30px 0px;
+  
+    width: 100%;
+    height: 900px;
+    background-color: rgb(127, 179, 161);
+    border-radius: 30px;
+    /* display: inline-block */
+    
+}
+.aa{
+     width: 300px;
+    height: 400px;
+    background-color: white;
+    /* float: left; */
+    margin: 0px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    /* margin: 10px 10px; */
+    display: inline-block;
+}
+/* .mp>#men1,#men2,#men3,#men4{
+    justify-content: center;
+    justify-content: space-evenly;
+    
+} */
+ #suba1{
+    width: 90%;
+    height: 400px;
+    background-color:rgb(127, 179, 161);
+    margin: 15px;
+justify-content: center;
+
+ }
+
+#men1,#men2,#men3,#men4{
+    width: 300px;
+    height: 400px;
+     border-radius: 20px;
+    /* margin: 30px 0px; */
+align-self: center;
+ justify-content: space-between;
+}
+
+#men5{
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    /* margin: 20px 100px; */
+
+}
+#men6{
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    /* margin: 20px 20px; */
+}
+#men7{
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    /* margin: 20px 150px; */
+    
+}
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.cart{
+    border-radius: 8px;
+    width: 100px;
+    height: 30px;
+  border: 1px solid black;
+  background-color: orange;
+}
+#suba2{
+ 
+     width: 90%;
+    height: 300px;
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+    background-color:rgb(127, 179, 161) ;
+}
+#men5{
+    align-items: flex-start;
+}
+#men6{
+    align-items: center;
+}
+#men7{
+    align-items: flex-end;
+}
+/* 
+#men{
+    width: 100%;
+    height: 0px;
+    text-align: center;
+} */
+
+
+/* women section */
+#womenparent{
+    margin: 30px 0px;
+    width: 100%;
+    height: 950px;
+    background-color:rgb(215, 137, 97);
+    border-radius: 30px;
+    /* display: inline-block */
+   
+    
+}
+.aa{
+     width: 300px;
+    height: 400px;
+    background-color: white;
+    /* float: left; */
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    /* margin: 10px 10px; */
+    display: inline-block;
+}
+ #subb1{
+    width: 90%;
+    height: 450px;
+    background-color:rgb(215, 137, 97);
+    margin: 20px;
+    justify-content: center;
+
+ }
+ #subb2{
+    background-color:rgb(215, 137, 97);
+     width: 90%;
+    height: 400px;
+    margin: 0px 0px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+ }
+ 
+#women1,#women2,#women3,#women4{
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    /* margin: 30px 0px; */
+align-self: center;
+ justify-content: space-between;
+}
+
+#women5{
+    align-items: flex-start;
+}
+#women6{
+    align-items: center;
+}
+#women7{
+    align-items: flex-end;
+}
+
+ /* electronics */
+
+#elparent{
+    margin: 20px 0px;
+    width: 100%;
+    height: 950px;
+    background-color:rgb(199, 210, 127) ;
+    border-radius: 30px;
+    /* display: inline-block */
+}
+
+
+#subc1{
+     background-color:rgb(199, 210, 127);
+     width: 90%;
+    height: 450px;
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+}
+ #subc2{
+    background-color:rgb(199, 210, 127);
+     width: 90%;
+    height: 400px;
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+ }
+#el5{
+    align-items: flex-start;
+}
+#el6{
+    align-items: center;
+}
+#el7{
+    align-items: flex-end;
+}
+h1{
+    width: 100%;
+    height: 20PX;
+    text-align: center;
+}
+ /* home  */
+#haparent{
+    margin: 20px 0px;
+    width: 100%;
+    height: 1000px;
+    background-color:rgb(233, 209, 234) ;
+    border-radius: 30px;
+    /* display: inline-block */
+}
+#subd1{
+     width: 90%;
+    height: 450px;
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+    background-color:rgb(233, 209, 234);
+}
+ #subd2{
+    background-color:rgb(233, 209, 234) ;
+     width: 90%;
+    height: 400px;
+    margin: 0px 0px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+ }
+#ha5{
+    align-items: flex-start;
+}
+#ha6{
+    align-items: center;
+}
+#ha7{
+    align-items: flex-end;
+}
+/* beauty */
+#muparent{
+    margin: 20px 0px;
+    width: 100%;
+    height: 900px;
+    background-color:rgb(237, 237, 139) ;
+    border-radius: 30px;
+    /* display: inline-block */
+}
+
+
+#sube1{
+     width: 90%;
+    height: 400px;
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+    background-color:rgb(237, 237, 139)
+}
+ #sube2{
+    background-color:rgb(237, 237, 139) ;
+     width: 90%;
+    height: 400px;
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+ }
+#mu5{
+    align-items: flex-start;
+}
+#mu6{
+    align-items: center;
+}
+#mu7{
+    align-items: flex-end;
+}
+  /* groccesry */
+#grparent{
+    margin: 20px 0px;
+    width: 100%;
+    height: 1050px;
+    background-color:rgb(210, 152, 111) ;
+    border-radius: 30px;
+    /* display: inline-block */
+}
+#subf1{
+     width: 90%;
+    height: 500px;
+    margin: 10px 10px ;
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 0px;
+    background-color:rgb(210, 152, 111) ;
+}
+ #subf2{
+    background-color:rgb(210, 152, 111) ;
+     width: 90%;
+    height: 400px;
+    /* margin: 10px 10px ; */
+    text-align: center;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 0px;
+ }
+#gr5{
+    align-items: flex-start;
+}
+#gr6{
+    align-items: center;
+}
+#gr7{
+    align-items: flex-end;
+}
+.shop2 {
+    display: inline-block;
+    padding: 14px 45px;
+    border-radius: 10px;
+    background: #4b3f3f;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+#cn{
+    background-color: gray;
+    width: 100%;
+    height: 150px;
+    justify-content: center;
+    margin-top: 0px;
+    font-size: 15px;
+}
+footer{
+    text-align: center;
+    width: 100%;
+    height: 100px;
+    background-color: darkslategrey;
+    align-content: center;
+    font-size: 40px;
+}

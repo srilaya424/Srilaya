@@ -1,0 +1,63 @@
+div{
+    width: 30%;
+    height: 500px;
+    border: 5px solid black;
+    float: left;
+}
+#radial1{
+    background-image: radial-gradient(red,yellow,green);
+
+}
+#radial2{
+    background-image: radial-gradient(white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black,white,black);
+}
+#radial4{
+    width: 100%;
+    height: 720px;
+    background-image: radial-gradient(red,yellow,green,black,skyblue,hotpink);
+    border-radius: 100%;
+
+}
+#radial3{
+    background-image: radial-gradient(circle,red,yellow,green);
+    background-image: radial-gradient(red 20%,yellow 30%,green 50%);
+}
+/* the gradient can speread unitl it reaches a side or a cornar of thet rectangle.
+closest-side   \  small circle
+farthest-side   \  medium circle
+closest_corner   \  sligtly larger circle
+fathest-cornar    \  biggest circle(fills box)
+
+fathest-cornar-the ending shape is size tio exactly meet the fathest-cornar of the box from center
+*/
+
+#radial5{
+    background-image: radial-gradient(farthest-corner,black,purple,blue);
+
+    background-image: radial-gradient(farthest-corner at 60% 55%,black,purple,blue);
+
+}
+#radial6{
+    background-image: radial-gradient(farthest-side,black,purple,blue);
+}
+#radial7{
+    background-image: radial-gradient(closest-side,black,purple,blue);
+}
+#radial8{
+    background-image: radial-gradient(closest-corner,black,purple,blue);
+}
+#radial9{
+    background-image: radial-gradient(green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink,green,hotpink);
+    border-radius: 100%;
+}
+#radial10{
+    background-image: repeating-radial-gradient(red,yellow 20px,green 40px);
+}
+#shadow{
+    width: 100%;
+    height: 700px;
+    background-image: radial-gradient(white,transparent,black,white),url(../../ASSERTS/IMAGES/daddy.png);
+    border-radius: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}

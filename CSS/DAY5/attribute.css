@@ -1,0 +1,62 @@
+/*1.tagname[attribute name]*/
+
+a[href]{
+    
+    font-size: 30px;
+    background-color: skyblue;
+}
+a[target]{
+    background-color: palevioletred;
+}
+a[stylee]{
+    background-color: deepskyblue;
+}
+/* 2.tagname[attribute name="value"]*/
+
+a[target="_blank"]{
+    background: lightcoral;
+}
+a[target="_top"]{
+    background-color: aquamarine;
+}
+ /*3.tagname[attribute name~="value"]*/
+ img{
+    width: 300px;
+ }
+img[alt~="flower"]{
+    border-radius: 100%;
+    border: 10px solid blue;
+}
+img[alt~="flowers"]{
+    border: 20px double rosybrown;
+}
+/*4.tagname[attribute name^="value"]*/
+h1[id^="top"]{
+    background-color: aqua;
+    width: 50%;
+    font-size: 50px;
+}
+/*5.tagname[attribute name$="value"]*/
+h1[id$="next"]{
+    background-color: black;
+    width: 50%;
+    font-size: 80px;
+    color: lawngreen;
+}
+/*6.tagname[attribute name*="value"]*/
+
+ h1[id*="next"]{
+    background-color: black;
+    width: 50%;
+    font-size: 80px;
+    color: hotpink;
+}
+/*7.tagname[attribute name|="value"]*/
+
+h1[id|="top"]{
+    background-color: black;
+    width: 50%;
+    font-size: 80px;
+    color: darkcyan;
+}
+

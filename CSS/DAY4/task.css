@@ -1,0 +1,21 @@
+ #garden{
+    background-color: rgb(215, 141, 166);
+    width: 100%;
+    height: 950px;
+}
+#container{
+    background-color: white;
+    width: 50%;
+    height: 750px;
+}
+#voilets,#nature,#and{
+    background-color: white;
+}
+#basil,#aloevera,#mint{
+    background-color: lightblue;
+    width: 90%;
+}
+#roses,#voilets,#nature,#and{
+    background-color: lightblue;
+    width: 90%;
+}

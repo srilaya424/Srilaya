@@ -1,0 +1,25 @@
+/* 
+:link the CSS :link pseudo-class is used to select and style   unvisited links.
+note: The:link pseudo-class does not style links that have alredy been visited.*/
+
+a:link{
+    background-color: lawngreen;
+}
+/* :visited: The CSS :visited pseudo-class is used to select and style visited links*/
+a:visited{
+    background-color: green;
+    color: red;
+}
+
+a:hover{
+    font-size: 80px;
+    background-color: hotpink;
+    font-family: 'Courier New', Courier, monospace;
+    color: lawngreen;
+}
+a:active{
+    background-color: yellow;
+    color: crimson;
+
+}
+/* :active the CSS

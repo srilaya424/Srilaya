@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <script src="event5&6.js" defer></script>
+</head>
+<style>
+    img{
+        width: 500px;
+    }
+    marquee{
+        margin-top: 1000px;
+        transition: all 2s;
+    }
+</style>
+<body onkeydown="jump()" onkeyup="down()">
+    <marquee behavior="alternate" direction="right" scrollamount="30">
+        <img src="../../ASSERTS/IMAGES/radditrunning.png" alt="">
+    </marquee>
+</body>
+</html>
+
+<!-- output:-
+  click the letters on keybord-->

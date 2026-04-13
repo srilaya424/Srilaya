@@ -1,0 +1,15 @@
+*{
+    margin: 0vw;
+    padding: 0vw;
+}
+#car{
+    width: 100vw;
+    height: 48.5vw;
+    background: teal url(../../ASSERTS/IMAGES/car.jpg) no-repeat ;
+    background-size: 100% 100%;
+}
+h1{
+    font-size: 7vw;
+    color: wheat;
+    padding: 5vw 0vw 0vw 34vw;
+}

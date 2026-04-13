@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#contentbox{
+    width: 700px;
+    height: 200px;
+    font-size: 50px;
+    background-color: lightslategrey;
+    padding: 60px;
+    border: 5px solid black;
+    box-sizing: content-box;
+    /*total width=content width+border+padding
+     total height=content height+border+padding*/
+     /*content width=500px+2*60+2*5=630px
+     content height=200+2*6+2*5=330px
+
+     total 630+330=960px
+
+     500+200+240+20=960*/
+
+}
+#borderbox{
+    width: 700px;
+    height: 200px;
+    font-size: 50px;
+    background-color: lightblue;
+    padding: 60px;
+    border: 5px solid black;
+    box-sizing: border-box;
+
+    /*content width=500px-2*60-2*5=370px
+     content height=200-2*6-2*5=70px
+     total 370+70=440px*/
+
+}

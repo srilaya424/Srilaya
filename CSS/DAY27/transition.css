@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* #container{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+} */
+/* /transition-delay specifies the delY BEFORE THE TRANSITION EFFECT START */
+/* img{
+    width: 400px;
+    transition: margin-left 3s;
+    transition-delay: 3s;
+}
+#container:hover>img{
+    margin-left: 75%;
+} */
+ /* this property allows a transition effect to change speed over */
+#container1{
+    width: 100%;
+    height: 980px;
+    background-color: hotpink;
+}
+img{
+    width: 280px;
+     display: block;
+     transition: margin-left 3s;
+}
+#container1:hover img{
+    margin-left: 87%;
+}
+#car{
+    transition-timing-function: ease;
+}
+#bike{
+    transition-timing-function: ease-in;
+}
+/* ease-in-out specifies a transition effcet eith a slow start and end */
+#truck{
+    transition-timing-function: ease-in-out;
+}
+/* linerar specifies a transition effect with the same speed from start to end */
+#jcb{
+    transition-timing-function: linear;
+}
+/* ease-in-out specifies a trasition effect with a slow end */
+#train{
+    transition-timing-function: ease-out;
+}

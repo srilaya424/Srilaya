@@ -1,0 +1,74 @@
+/*body{
+    background-color: deepskyblue;
+}
+input{
+    width: 40%;
+    height: 70px;
+    border: 10px solid black;
+    background-color: yellow;
+    background-color: transparent;
+    font-size: 60px;
+    color: wheat;
+}*/
+body{
+    /*width: 10%;
+    height: 500px;
+    background-color: aqua;*/
+   /* height:5000px;
+    background-image: url(../../ASSERTS/IMAGES/daddy.png);
+    background-repeat: no-repeat;
+    background-repeat:repeat ;
+    background-repeat:repeat-x ;
+    background-repeat:repeat-y;
+    background-repeat:space ;
+    background-size: 100px;
+    background-size: 300px 250px;
+
+/* The background-position property sets the starting position of background image*/
+/*height: 700px;
+background-color: rosybrown;
+background-repeat: no-repeat;
+background-repeat: no-repeat;
+background-position: left;
+background-position: right;
+background-position: center;
+background-position: center left;
+background-position: center right;
+background-position: top center;
+cbackground-position: top right;
+background-position: bottom left;
+background-position: bottom right;
+background-position: 300PX;
+background-position: 200PX 100PX;
+background-position: -100PX -50PX;
+background-position: 50%;
+background-position: 20% 80%;
+
+/*The background-attachment propery sets whether a background image scroll with the rest of the page, or is fixd.*/
+/*height: 2500px;
+background-position: 500px 300px;
+background-position: scroll;
+background-position: local;
+background-position: fixed;
+
+/* background-attachment:auto;
+   background-size: contain;
+   background-size: cover;
+
+background-position: top;
+height: 1000px;
+background-image: url(../../ASSERTS/IMAGES/paris.jpg);
+background-size: auto;
+background-size: contain;*/
+background-size: cover;
+
+}
+h1{
+    color: goldenrod;
+}
+div{
+    width: 80%;
+    height: 1500px;
+    background: white url(../../ASSERTS/IMAGES/spiderman.png)500px 300px no-repeat fixed;
+    
+}

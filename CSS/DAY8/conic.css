@@ -1,0 +1,25 @@
+div{
+  width: 350px;
+  height:350px ;
+  border: 5px solid; 
+  float: left; 
+}
+/* background-image: conic-gradient([from angle] [at position] color degrww,color degree,..)*/
+#conic1{
+    background-image: conic-gradient(red,yellow,green,blue,orange,black);
+}
+#conic2{
+    background-image: conic-gradient(red 0deg,red 90deg,yellow 90deg,yellow 120deg,blue 120deg,blue 180deg,lime 180deg,lime 240deg,black 360deg); 
+    border-radius: 100%;
+}
+#conic3{
+    background-image: conic-gradient(from 90deg,red,yellow,green);
+}
+#conic4{
+    background-image: conic-gradient(at 60% 60%,skyblue,yellow,hotpink);
+     border-radius: 100%;
+
+}
+#conic5{
+    background-image: conic-gradient(from 90deg at 45% 30%,pink,blue,purple,yellow,green);
+}

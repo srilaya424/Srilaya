@@ -1,0 +1,85 @@
+*{
+    margin: 0PX;
+    padding: 0PX;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+div{
+    display: flex;
+    justify-content: center;
+}
+span{
+    color: skyblue;
+    font-size: 150px;
+    margin-top: 300px;
+    float: left;
+    font-weight: bold;
+    animation-name: letters;
+    animation-duration: 2s;
+    animation-direction: alternate;
+    animation-iteration-count: 2;
+}
+/* @keyframes letters{
+    from{
+            transform: translate(0px,-300px) rotate(0deg) rotateY(120deg) ;
+    }
+     to{
+            transform: translate(0px,0px) rotate(0deg) rotateY(180deg) ;
+    }
+} */
+@keyframes letters{
+0%{
+            transform: translate(0px,-300px) rotate(0deg) rotateY(120deg) ;
+
+}
+25%{
+            transform: translate(0px,0px) rotate(0deg) rotateX(-180deg) ;
+
+}
+50%{
+            transform: translate(0px,-300px) rotate(0deg) rotate(-120deg) ;
+
+}
+100%{
+            transform: translate(0px,300px) rotate(0deg) rotateY(120deg) ;
+
+}
+
+}
+
+
+
+
+    #a{
+    animation-timing-function: ease;
+        transform: translateY(400px) translate(0px,-400px);
+        /* animation-fill-mode: forwards; */
+        animation-direction: alternate;
+        
+}
+#b{
+     animation-timing-function: ease-in;
+        transform: translateY(400px) translate(0px,-400px);
+        /* animation-fill-mode: backwards; */
+        animation-direction: alternate;
+}
+#c{
+     animation-timing-function: ease-out;
+        transform: translateY(400px) translate(0px,-400px);
+        /* animation-fill-mode: backwards; */
+        animation-direction: alternate;
+}
+#d{
+     animation-timing-function: ease-in-out;
+        transform: translateY(400px) translate(0px,-400px);
+        /* animation-fill-mode: backwards; */
+        animation-direction: alternate;
+}
+#e{
+     animation-timing-function: linear;
+        transform: translateY(400px) translate(0px,-400px);
+        /* animation-fill-mode: backwards; */
+        animation-direction: alternate;
+}

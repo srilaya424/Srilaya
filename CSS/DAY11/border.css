@@ -1,0 +1,126 @@
+h1{
+    font-size: 50px;
+    background-color: palevioletred;
+    width: 60%;
+}
+#solid{
+    border-color: black;
+    border-width: 10px;
+    border-style: solid;
+    
+}
+#double{
+    border-color: black;
+    border-width: 10px;
+    border-style: double;
+    
+}
+#dotted{
+    border-color: black;
+    border-width: 10px;
+    border-style: dotted;
+    
+}
+#dashed{
+    border-color: black;
+    border-width: 10px;
+    border-style: dashed;
+    
+}
+#none{
+    border-color: black;
+    border-width: 10px;
+    border-style: none;
+    
+}
+#hidden{
+    border-color: black;
+    border-width: 10px;
+    border-style: hidden;
+    
+}
+img{
+    width: 30%;
+}
+#groove{
+    border: 50px groove lightgreen;
+
+}
+#ridge{
+    border: 50px ridge lightgreen;
+
+}
+#inset{
+     border: 50px inset lightskyblue;
+}
+#outset{
+     border: 50px outset lightskyblue;
+}
+img{
+    width: 500px;
+}
+#sides{
+    width: 500px;
+    height: 320px;
+    background-color: antiquewhite;
+    border-left: 30px groove purple;
+    border-top: 30px ridge rgb(207, 15, 207) ;
+    border-right: 30px outset deeppink;
+    border-bottom: 30px inset deeppink ;
+    
+}
+
+div{
+    width: 300px;
+    height: 280px;
+    background-color: lightcoral;
+    border: 5px solid rgb(0, 0, 0);
+    float: left;
+}
+#circle1{
+    border-radius:100% ;
+    border-radius: 200px;
+}
+#circle2{
+    background-color: rgb(22, 97, 145);
+    border-radius: 100% 0% ;
+    border-radius: 200px 0%;
+}
+#circle3{
+    background-color: violet;
+    border-radius:100% 50% 80% 100% ;
+}
+#circle4{
+    background-color: rgb(93, 30, 93);
+    border-radius: 200px 100px 160px 400px;
+}
+div{
+    width: 300px;
+    height: 280px;
+    background-color: lightcoral;
+    border: 5px solid rgb(0, 0, 0);
+    float: left;
+}
+
+#ellipse1{
+    background-color: skyblue;
+    border-radius: 100%/100%;
+    border-radius: 200px/200px;
+    border-radius: 100% 0% 100% 0%/100% 0% 100% 0%;
+}
+#ellipse2{
+    background-color: hotpink;
+    border-radius: 100% 150%/30% 70%;
+    border-radius: 500px 70px/17% 300%;
+    border-radius:0% 100% 0% 100%/0% 100% 0% 100% ;
+}
+#ellipse3{
+    background-color: darkmagenta;
+    border-radius: 100% 0% 70% 30%/30% 0% 100% 70% ;
+    border-radius: 100% 0% 100% 0%/100% 0% 100% 0%;
+}
+#ellipse4{
+    background-color: dodgerblue;
+    border-radius:  0% 100% 100% 0%/100% 0% 100% 0%;
+    border-radius: 0% 100% 0% 100%/0% 100% 0% 100%;
+}

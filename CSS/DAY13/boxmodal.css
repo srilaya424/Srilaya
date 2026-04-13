@@ -1,0 +1,29 @@
+div{
+    width: 50%;
+    width: 500px;
+    height: 500px;
+    background-color: grey;
+    border: 10px solid red;
+}
+
+img{
+    background-color: blue;
+    width: 100px;
+    padding: 40px;
+    padding: 30px 50px 10px 20;
+    padding: 10px;
+    margin: 40px;
+    margin: 40px 60px 35px 50px;
+}
+h1{
+    border: 5px solid purple;
+    width: 120px;
+    padding: 50px;
+    margin: 60px;
+    padding-left: 30px;
+    padding-right: 40px;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    padding: 100px;
+
+}

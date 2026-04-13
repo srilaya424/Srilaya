@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+img{
+    width: 500px;
+    border-radius: 100%;
+    margin-top: 200px 0px 0px 1000px;
+    /* filter: none|blur|brightness()|contrast|drop-shadow()| */
+    filter: blur(0px);
+    filter: blur(5px);
+    filter: brightness(0%);
+    filter: brightness(100%);
+
+    filter: contrast(0%);
+    filter: contrast(100%);
+    filter: contrast(200%);
+
+    filter:grayscale(0px);
+    filter:grayscale(50px);
+    filter:grayscale(100px);
+
+    filter:hue-rotate(0deg);
+    filter:hue-rotate(90deg);
+    filter:hue-rotate(120deg);
+    filter:hue-rotate(180deg);
+
+/* 0% is completly transparent.
+100% (1) is defualt and reprasents the original image(no-transparency).
+
+note: Negative value are not allowed*/
+    filter: opacity(100%);
+    filter: opacity(50%);
+    filter: opacity(0%);
+    filter: opacity(20%);
+    filter: opacity(0%);
+    filter: opacity(0.5%);
+    filter: opacity(1%);
+    filter: opacity(100%);
+    /*  */
+    filter: saturate(0%);
+    filter: saturate(100%);
+    filter: saturate(250%);
+    filter: saturate(1%);
+
+    filter: invert(0%);
+    filter: invert(100%);
+    filter: invert(150%);
+    filter: invert(40%);
+
+    filter: sepia(0%);
+    filter: sepia(50%);
+    filter: sepia(100%);
+    filter: brightness(120%) contrast(50%) blur(2px);
+
+    /* background
+    backgrount-image
+    border-image
+    border-image -source
+    content
+    cursor
+    filter
+    lidt-style
+    list-style-images
+    mask
+    mask-image
+    offset-path
+    clip-path
+    @font-face
+    @counter-style
+    @import
+    @manespace */
+}

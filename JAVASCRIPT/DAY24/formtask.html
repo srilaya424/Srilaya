@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./formtask.js" defer></script>
+</head>
+<body>
+    <style>
+        table{
+            border: 2px solid;
+            border-collapse: collapse;
+        }
+        tr{
+            border: 2px solid;
+        }
+        input{
+            width: 95%;
+        }
+    </style>
+        <table>
+            <tr>
+                <th colspan="2">Login Form</th>
+            </tr>
+            <tr>
+            <th><input type="text" placeholder="Enter the first name" id="fname" oninput="fun()"></th>
+            <th><input type="text" placeholder="Enter the last name" id="lname" oninput="fun()"></th>
+        </tr>
+        <tr>
+            <th colspan="2"><input type="password" placeholder="Enter the Password" id="pass" oninput="fun()"></th>
+            
+        </tr>
+        <tr>
+            <th colspan="2"><input type="password" placeholder="Enter the confirm password" id="conpass" oninput="fun()"></th>
+            
+        </tr>
+        <tr>
+            <th colspan="2"><input type="tel" placeholder="Enter ur mobile Number" id="mob" oninput="fun()"></th>
+            
+        </tr>
+        <tr>
+         <th colspan="2"><input type="submit" disabled id="result"></th>
+
+        </tr>
+        </table>
+</body>
+</html>

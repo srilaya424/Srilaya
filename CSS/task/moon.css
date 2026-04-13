@@ -1,0 +1,72 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#star{
+    width: 100%;
+    height: 980px;
+    background-image: url(../../ASSERTS/IMAGES/sky3.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 300vh;
+}
+#hunter{
+    width: 730px;
+    margin-top: 530px;
+    transition: transform 2s;
+    margin-left:5% ;
+}
+#star:hover #hunter{
+    transform: translateX(-100px);
+}
+#see{
+    width: 750px;
+    margin-left: 10%;
+    transition: transform 2s;
+
+}
+#m2{
+
+    background-image: url(../../ASSERTS/IMAGES/mountains.png);
+     width: 900px;
+    margin-left: 30%;
+    transition: transform 2s;
+
+}
+#star:hover #see{
+    transform: translateX(50px);
+}
+#moon{
+    width: 400px;
+    height: 350px;
+    position: absolute;
+    top: 50px;
+    margin-top: 400px;
+    left: 800px;
+    right: 100px;
+    display: none;
+        /* transform: rotateZ(180deg); */
+}
+#star:hover >#moon{
+    display: block;
+    /* transform: rotateZ(360deg); */
+    transform: translateY(-400px);
+}
+h1{
+    position: absolute;
+    top: 200px;
+    left: 600px;
+    color: transparent;
+    font-size: 230px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-family: cursive;
+     margin-top: 510px;
+
+}
+div:hover h1{
+    text-shadow: 5px 5px 5px yellow, -5px -5px 5px green;
+color: white;
+transform:rotate(360deg) translateY(-300px)scale(0.5);
+ 
+}

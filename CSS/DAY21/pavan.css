@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#container{
+    width: 40%;
+    height: 500px;
+    background-color: skyblue;
+    margin: 100px 0px 0px 400px;
+    box-shadow: 15px 15px 15px black,-15px -15px 15px olive;
+}
+#pawan{
+    font-size: 50px;
+    letter-spacing: 10px;
+    padding-top: 33%;
+    padding-left: 90px;
+    color: white;
+}
+#ram{
+    font-size: 50px;
+    letter-spacing: 10px;
+    padding-top: 5%;
+    padding-left: 200px;
+    color: transparent;
+}
+#container{
+    background-image: url(../../ASSERTS/IMAGES/pavankalyan.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+#container:hover{
+    background-image: url(../../ASSERTS/IMAGES/ram.jpg);
+    background-size: 100% 100%;
+    border-radius: 100%;
+    box-shadow: 15px 15px 15px hotpink,-15px -15px 15px lightseagreen;
+        transition: all 4s;
+
+
+}
+#container:hover>#pawan{
+    color: transparent;
+    transition: all 4s;
+
+}
+#container:hover>#ram{
+    color: black;
+        transition: all 4s;
+
+}

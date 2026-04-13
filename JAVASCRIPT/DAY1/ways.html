@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="ways.js" defer></script>
+</head>
+<body>
+    <!-- INLINE JA -->
+    <button onclick="alert('This is inline js')" >Click here</button>
+    <button onmouseover="alert('this is a line js by on mouse over')"> Click here</button>
+
+    <!-- INTERNAL JS -->
+     <h1 id="head"></h1>
+     <script>
+        console.log("this is an internal js using browser consile")
+        document.getElementById("head").innerHTML="this is an internal js"
+     </script>
+</body>
+</html>

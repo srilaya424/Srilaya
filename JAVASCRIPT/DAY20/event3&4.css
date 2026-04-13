@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-image: radial-gradient(blue,black,blue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    width: 500px;
+    height: 100px;
+    border: 3px solid;
+    border-radius: 20px;
+    font-size: 40px;
+    position: relative;
+}
+#eye{
+    width: 80px;
+    position: absolute;
+    z-index: 1;
+    margin-top: 15px;
+    margin-left: 400px;
+}
+/* input::-ms-reveal{} --------------> password eye butten hide*/

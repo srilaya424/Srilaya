@@ -1,0 +1,40 @@
+#linear1{
+width: 25%;
+height: 350px;
+background-color: red;
+background-image: linear-gradient(red, yellow,green);
+border: 5px solid;
+float: left;
+}
+#linear2{
+    width: 25%;
+    height: 350px;
+    background-color: pink;
+    background-image: linear-gradient(pink,transparent,yellow);
+    border: 5px solid;
+    float: left;
+}
+#linear3{
+    width: 25%;
+    height: 350px;
+    background-image: linear-gradient(to right,plum,yellow,purple);
+    border: 5px solid;
+    float: left;
+}
+#linear4{
+    width: 25%;
+    height: 350px;
+    background-image: linear-gradient(to right top,violet,indigo,blue,green,yellow,orange,red);
+    border: 5px solid;
+    float: left;
+}
+#linear5{
+    width: 25%;
+    height: 350px;
+    background-image: linear-gradient(purple,transparent,blue),url(../../ASSERTS/IMAGES/Teddy\ bear.jpg);
+    border: 5px solid;
+    float: left;
+    background-size: 100% 100%;
+    
+}
+

@@ -1,0 +1,102 @@
+h1{
+    /* the font-size property in css is used to sepcify the size of the text. it can be set using different units like pixels, em,rem,percentages and more, making it flexble for responsive desings. font size plays a key role in readablety, improving the user experience and maintaing the overall asesthetics of a website.*/
+
+    font-size: 80px;
+
+    /* CSS colors are used to change the look of text, background, border and othrs elements on a webpage they hekp make a site more attractive and easy to read.
+    color can be set using names, HEX codes,RGB,RGBA,HSK,or,HSLA VALUES.
+    used to style text,backgrounds and borders.
+    help create contrast, highlight content, and improve visual,design.*/
+
+    color: rgb(150, 13, 13);
+
+    /* the text-transsform property in css is used to control the capitalization of text. it allows you to transform text to uppercase, lowercase or capitalize the first letter of each word/*/
+
+    text-transform: uppercase;
+    text-transform: lowercase;
+    text-transform: capitalize;
+
+    /* the letter-spacing propery is css is used to adjest the space between charecters in a block of text. it helps to control the spacing, allowing you to increase or decrease the space for better readability or to create a specific visual effect.*/
+
+    letter-spacing: 15px;
+
+    /* The wordd-spacing property adjusts the white space between words, increasing or decreasing. This CSS property can be set to normal or a spacific lenght(positive or negative), improve readability and text formatting.*/
+
+    word-spacing: 20px;
+
+    /* The CSS text-decoration property is used to specify the secoration of text, including overlines, underlines, and line-throught . we can include stley like solid, double, dotted,dashed or way lines. and we can styles with colors*/
+
+    text-decoration: underline;
+    text-decoration: line-through;
+    text-decoration: overline;
+    text-decoration: none;
+    text-decoration: 5px solid underline skyblue;
+    text-decoration: 5px wavy underline darkmagenta;
+}
+p{
+    font-size: 30px;
+
+    /* the text-align property in css controls the horizantal alignment of inline content(such as text) and inline-block elements within their containing block-level element.*/
+
+    text-align: left;
+    text-align: right;
+    text-align: center;
+    text-align: justify;
+
+    /* the text-indent property in css used to define the indentation of the first line in each block of text.*/
+
+    text-indent: 200px;
+
+    /* the text-shadow property adds shadows to text for depth and emphasis. it acceps values for horixontal and vertical shadow positions, blur radius, and shadow color, the default is no shadow is none.*/
+
+    text-shadow: 1px 1px 1px red, -1px -1px 1px blue;
+
+    /* the CSS font-weight property is used to set the weight or thickness of the font used with HTML text the font-weight appied will depend on the font family used and the browser*/
+
+    font-weight: bolder;
+
+    /* the CSS font-style property specifies the font style for a text
+    normal-the text is shown normally
+    italic- the text  is shown italics
+    oblique- the text is "leaning"(oblique is very similar to italic)*/
+    font-style: oblique;
+
+}
+h2{
+    /* the css font-family property specifies the font for an elements.
+
+    type of font family:
+    family-name: spacific names of font families, such as "time","courier","Arial",etc
+
+    generic-family:names of generic font families, suchas "serif","sans-serif"."cursive","monospace"*/
+    
+    font-family: cursive;
+    font-family: fantasy;
+    font-family: sans-serif;
+    font-weight: monospace;
+    font-family: 'Courier New', Courier, monospace;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+    font-family: monospace;
+
+    
+ font-family: "Bungee Spice", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  /* the background-clip propperty in css controls how a background (color or image ) extends whithin an element
+  or
+  the background-clip property defines how far the background (color, image, gradient)should */
+
+  background-image: linear-gradient(to right,red,blue,yellow,purple,orange);
+  /* color: transparent; */
+  
+
+}
+img{
+    width: 400px;
+    border-radius: 100%;
+    margin-left: 400px;
+    margin-top: 100px;
+    box-shadow: 15px 15px 15px hotpink,-15px -15px 15px black;
+}

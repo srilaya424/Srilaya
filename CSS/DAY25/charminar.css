@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: 0px;
+    transition: all 1s;
+}
+body{
+    background-color: black;
+}
+fieldset{
+    width: 700px;
+    height: 600px;
+    border: 20px double lawngreen;
+    margin-top: 5%;
+    margin-left: 30%;
+    background-image:url(../../ASSERTS/IMAGES/charminar.jpg), linear-gradient(purple,pink);
+    background-repeat:no-repeat ;
+    background-size: 40%,100% 100%;
+    background-position: center;
+    border-radius: 20px;
+}
+legend{
+    width: 200px;
+    height: 30px;
+    background-color: white;
+    border: 10px double orange;
+    font-weight: bold;
+    letter-spacing: 5px;
+    font-size: 25px;
+    text-shadow: 2px 2px 2px ;
+    border-radius: 20px;
+}
+h3{
+    width: 20%;
+    font-size: 40px;
+    padding-left: 490px;
+    color: transparent;
+}
+p{
+    width: 40%;
+    height: 250px;
+    font-size: 25px;
+    color: white;
+    text-align: justify;
+    margin-left: 400px;
+    margin-top: 20px;
+    font-weight: bold;
+    word-spacing: 5px;
+    color: transparent;
+}
+fieldset:hover{
+    background-image:url(../../ASSERTS/IMAGES/charminar.jpg),linear-gradient(purple,pink);
+    background-size: 50% 60%, 100% 100%;
+    background-position: 20px 50px, center;
+}
+fieldset:hover legend{
+    text-align: center;
+}
+fieldset:hover h3{
+    color: white;
+    text-decoration: 5px wavy underline yellow;
+}
+fieldset:hover p{
+    color: yellow;
+    text-shadow: 1px 1px 1px black;
+}

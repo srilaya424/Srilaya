@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    
+        <fieldset style="width: 70%;border: 5px double;">
+            <legend><h2>Form</h2></legend>
+            <form action="https://www.instagram.com">
+                <label for="name">Username:</label>
+                <input type="text" required id="name" minlength="3" maxlength="15" placeholder="Enter ur Username"><br>
+
+                <label for="">Password:</label>
+                <input type="Password" required autofocus placeholder="Enter ur Password"><br>
+
+                <label for="">DOB</label>
+                <input type="date" required max="2060-12-31" min="2000-01-01" placeholder="Enter ur DOB"><br>
+
+                <label for="">Mobile number</label>
+                <input type="tel" required pattern="[0-9]{10}" placeholder="Enter ur Mobile Number"><br> 
+
+                <label for="">Email</label>
+                <input type="email" placeholder="Enter ur Email"><br>
+                
+                <label for="">Age</label>
+                <input type="number" min="18" max="30" placeholder="ur Age"> <br>
+
+                <label for="">Gender</label>
+                <input type="radio" name="gen">Male
+                <input type="radio" name="gen">Female
+                <input type="radio" name="gen">Others <br>
+
+                <label for="">Resume</label>
+                <input type="file"><br>
+
+                <label for="photo"></label>
+                <input type="image" src="C:\WEB_M49\ASSERTS\IMAGES\daddy.png" style="width: 50px;"><br>
+
+                <label for="">Skills</label>
+                <input type="checkbox" disabled checked>Web
+                <input type="checkbox">Java
+                <input type="checkbox">SQL
+                <input type="checkbox">python<br>
+
+                <label for="">State</label>
+                <select name="" id="">
+                    <option value="" hidden>Choose ur State</option>
+                    <option value="State">Telangana</option>
+                    <option value="State">andhra pradesh</option>
+                    <option value="State">karnataka</option>
+                    <option value="State">Tamilnadu</option>
+                </select>
+                <select name="" id="">
+                    <option value="" hidden>  Choose Ur district</option>
+                    <optgroup label="AP">
+                        <option value="district">Vishaka</option>
+                        <option value="district">Nellore</option>
+                        <option value="district">Guntur</option>
+                        <option value="district">vijayawada</option>
+                    </optgroup>
+                    <optgroup label="TS">
+                        <option value="district">Warangal</option>
+                        <option value="district">Karimnagar</option>
+                        <option value="district">Khammam</option>
+                        <option value="district">Hanmakonda</option>
+                    </optgroup>
+                </select><br>
+
+                <label for="">district</label>
+                <input list="district" placeholder="Select ur district">
+                <datalist id="district">
+                    <option value="WARANGAL">Warangal</option>
+                    <option value="HANMAKONDA">Hanmakonda</option>
+                    <option value="SRICILLA">Sricilla</option>
+                    <option value="KARIMNAGAR">Karimnagar</option>
+                    <option value="Khammam">Khammam</option>
+                    <option value="HUSNABAD">Husnabad</option>
+                    <option value="PEDDAPELLI">Peddapelli</option>
+                    <option value="ADILABAD">adilabad</option>
+                </datalist><BR>
+
+                    <label for="">Address</label>
+                    <textarea name="" id=""></textarea>
+                    <input type="month">
+                    <input type="week">
+                    <input type="range">
+                    <input type="color">
+                    <button value="sign up" type="submit">Sign Up</button><br>
+
+
+
+    
+                <input type="submit" value="sign up">
+                <input type="reset" value="clear all">
+
+                <address>
+                    visit us:<a href="https://www.google.com/search?q=jspiders.com&oq=j&gs_lcrp=EgZjaHJvbWUqBggBEEUYOzIGCAAQRRg5MgYIARBFGDsyBggCEEUYPDIGCAMQRRg8MgYIBBBFGDwyBggFEEUYPNIBCTM4ODFqMGoxNagCCLACAfEFMKrn6_5ySEw&sourceid=chrome&ie=UTF-8">Jspiders</a><br>
+                    JNTU Jspiders<br>
+                    email to:<br>
+                    Jspiders@gmail.comm
+                </address>
+            </form>
+        </fieldset>
+    
+</body>
+</html>

@@ -1,0 +1,87 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom, gray,black);
+}
+#container{
+    width: 1000px;
+    height: 300px;
+    font-size: 70px;
+    
+}
+h1{
+    float: left;
+    color: wheat;
+    animation: letters 3s ease 2s 2 alternate-reverse both;
+    
+}
+@keyframes letters{
+    0%{
+        transform: translate(0px,-600px) ;
+    
+    }
+    40%{
+        transform: translate(0px,-200px) rotateY(60deg) rotate(20deg) ;
+    
+    }
+    60%{
+        transform: translate(0px,300px) rotateY(-60deg) rotate(-20deg) ;
+    
+    }
+    80%{
+        transform: translate(0px,-200px) rotate(360deg) rotateY(360deg) ;
+
+    }
+    100%{
+        transform: translate(0px,0px) rotate(-360deg) rotateY(0deg) ;
+
+    }
+
+}
+    #a{
+        animation-delay: 1s;
+        /* animation-timing-function: ease; */
+        /* transform: translateY(400px) translate(0px,-400px);
+        animation-direction: alternate; */
+        
+    }
+    #b{
+                animation-delay: 1.5s;
+
+        /* animation-timing-function: ease-in; */
+        /* transform: translateY(400px) translate(0px,-400px);
+        animation-direction: alternate; */
+    }
+    #c{
+                animation-delay: 2s;
+
+        /* animation-timing-function: ease-out; */
+        /* transform: translateY(400px) translate(0px,-400px);
+        animation-direction: alternate; */
+    }
+    #d{
+                animation-delay: 2.5s;
+
+     /* animation-timing-function: ease-in-out; */
+        /* transform: translateY(400px) translate(0px,-400px);
+        animation-direction: alternate; */
+    }
+    #e{
+        animation-delay: 1.5s;
+
+     /* animation-timing-function: linear; */
+        /* transform: translateY(400px) translate(0px,-400px);
+        animation-direction: alternate; */
+    }
+    #f{
+                animation-delay: 3s;
+
+        /* animation-timing-function: ease-out; */
+    }

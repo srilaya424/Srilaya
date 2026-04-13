@@ -1,0 +1,144 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-image: repeating-linear-gradient(120deg,red,yellow,green);
+    background-repeat: no-repeat;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 100%;
+    height: 250vh;
+    overflow-x: hidden;
+}
+header{
+    font-size: 30px;
+    width: 100%;
+    height: 10vh;
+    display:flex;
+    position: relative;
+     justify-content: space-evenly;
+     align-items: center;
+    /* background-color: blue; */
+    background-image: linear-gradient(to right,rgba(255, 0, 0, 0.384),yellow);
+    /* position: fixed; */
+}
+nav{
+    width: 550px;
+    height: 45px;
+    display: inline-block;
+    display: flex;
+    /* position: relative; */
+    margin-left: 50px;
+    gap: 50px;
+    /* position: fixed; */
+}
+a{  
+    border-radius: 10px;
+    text-align: center; 
+    padding: 10px;
+    width: 300px;
+display: inline-block;
+background-color: rgba(245, 222, 179, 0.404);
+    text-decoration: none;
+}
+#yoga{
+    width: 100%;
+    height: 500px;
+    background-image: url(../../ASSERTS/IMAGES/yoga4.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    margin-top: 20px;
+}
+h1[class="m1"]{
+    font-size: 50px;
+    
+    background-image: linear-gradient(120deg,pink,red,yellowgreen);
+color: transparent;
+background-clip:text ;
+text-align: center;
+padding-top: 200px;
+  
+}
+.m2{
+    font-size: 25px;
+    text-align: center;
+    gap: -300px;
+    color: white;
+}
+
+#yoga1{
+    width: 600px;
+    height: 200px;
+    background-color: wheat;
+    font-size: 20px;
+    padding: 30px;
+    display: inline-block;
+    margin: 0px 0px 0px 90px;
+}
+h3{
+    font-size: 30px;
+    background-image: linear-gradient(yellow,red);
+    color: transparent;
+    background-clip: text;
+    text-align: center;
+}
+h1{
+    font-size: 60px;
+    text-align: center;
+    background-image: linear-gradient(120deg,red,orange,yellow,green);
+    color: transparent;
+    background-clip: text;
+}
+#yoga2{
+    width: 100%;
+    height: 900px;
+    display: flex;
+    /* position: relative; */
+    padding: 20px;
+    margin: 20px;
+}
+#m3,#m4,#m5{
+   background-image: linear-gradient(white,rgba(0, 128, 0, 0.11));
+    width: 700px;
+    height: 900px;
+    display: inline-block;
+    margin: 0px 0px 0px 100px;
+    border-radius: 20px;
+}
+h4{
+    font-size: 25px;
+    color: red;
+    margin: 20px;
+}
+p{
+    font-size: 20px;
+    font-weight: 600;
+    margin: 20px;
+}
+#yoga3{
+     width: 100%;
+    height: 700px;
+    display: flex;
+    padding: 20px;
+    margin: 10px;
+}
+#m6{
+    width: 700px;
+    height: 750px;
+    background-image: linear-gradient(170deg,white,green);
+    margin: 0px 0px 0px 90px;
+    border-radius: 20px;
+}
+h2{
+    font-size: 25px;
+    margin: 20px;
+}
+footer{
+    width: 100%;
+    height: 50px;
+    background-image: repeating-linear-gradient(130deg,lightgreen,white,lightgreen);
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+    padding: 30px;
+}
+

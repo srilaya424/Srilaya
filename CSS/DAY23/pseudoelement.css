@@ -1,0 +1,126 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+input{
+    width: 40%;
+    height: 70px;
+    border: 5px solid;
+    border-radius: 20px;
+    font-size: 50px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    background-color: rgb(62, 215, 215);
+}
+/* the ::placeholder pseudo-elements styles placeholder text inside input fields */
+input::placeholder{
+    color: black;
+    background-image: linear-gradient(red,blue,yellow,green,purple);
+    background-image: url(../../ASSERTS/IMAGES/Teddy\ bear.jpg);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+/* The ::before pseudo-element allows you to insert content before the actual content of an element...*/
+/* h1{
+    font-size: 100px;
+}
+h1::before{
+    content:'🍎 ';
+} */
+/* The after pseudo-elements inserts content after the elements content. it is often used to add icons,styling cues, or sdditional details...*/
+/* h2{
+
+    font-size: 80px;
+}
+h2::after{
+    content:'🍌';
+} */
+/* The ::first-letter pseudo-elements target the first letter of a block of text,generally used for decorative initials in paragraphs...*/
+/* p{
+    font-size: 40px;
+    text-indent: 200px;
+}
+p::first-letter{
+    color: blue;
+    font-size:150px ;
+    font-family: cursive;
+} */
+/* the ::first-line pseudo-elements is used to style the first line of a block of text. it is particularly useful for emphasizing the introdection of paragraph....*/
+/* p::first-line{
+     color: hotpink;
+     font-family: monospace;
+} */
+/* the::marker pseudo elements styles the marker of list items */
+li{
+    font-size:  60px;
+    color: hotpink;
+    margin-left: 100px;
+}
+li::marker{
+    color: skyblue;
+    /* content:' @ '; */
+    content:'#';
+    font-weight: bold;
+    content: url(../../ASSERTS/IMAGES/burger11.jpg);
+}
+/* the::selection pseudo elements style the selected text */
+/* p{
+    font-size: 30px;
+    text-align: justify;
+    font-family: cursive;
+    color: blue;
+}
+p::selection{
+    background-color: black;
+    color: lawngreen;
+
+} */
+/* the ::file-selector-button pseudo-elements selector helps to stlye the button of a input type file */
+::file-selector-button{
+    background-color: orange;
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+h1{
+    font-size: 60px;
+    color: red;
+
+}
+h2{
+    font-size: 50px;
+    color: blue;
+    
+}
+p{
+    font-size: 40px;
+    text-align: justify;
+}
+::-webkit-scrollbar{
+    width: 70px;
+    border-radius: 30px;
+}
+::-webkit-scrollbar-button:single-button{
+    background-color:blueviolet ;
+    height: 16px;
+    width: 16px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: black;
+    background-image: url(../../ASSERTS/IMAGES/burger11.jpg) ;
+    border-radius: 100%;
+}
+/* ::-webkit-scrollbar-track-piece{
+    background-color: green;
+} */
+::-webkit-scrollbar-track{
+    background-color: yellow;
+}
+::-webkit-scrollbar-corner{
+    background-color: orange;
+    display: solid;
+}
+::-webkit-resizer{
+    background-color: hotpink;
+}

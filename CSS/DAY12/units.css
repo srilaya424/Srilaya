@@ -1,0 +1,27 @@
+p{
+    background-color: mediumturquoise;
+}
+#cm{
+    font-size:2CM ;
+}
+#mm{
+    font-size: 20mm;
+}
+#in{
+    font-size: 0.8in;
+}
+#px{
+    font-size: 30px;
+}
+#points{
+    font-size: 22pt;
+}
+#picas{
+    font-size:1.85PC ;
+}
+body{
+    font-size: 16px;
+}
+#percentage{
+    
+}

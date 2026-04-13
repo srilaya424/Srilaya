@@ -1,0 +1,23 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    background-color: skyblue;
+    height: 4000px;
+    background-image:url(../../ASSERTS/IMAGES/sun1-removebg-preview.png),url(../../ASSERTS/IMAGES/world-removebg-preview.png), url(../../ASSERTS/IMAGES/space.png);
+    background-repeat:no-repeat, no-repeat,no-repeat ;
+    background-size:50%,30%,100% 4000px;
+    background-position:-200px -200px,200px 2000px ,center;
+    background-attachment: fixed,scroll,scroll;
+}
+img{
+    width: 300px;
+}
+marquee{
+    width: 300px;
+    height: 2000px;
+    float: right;
+}

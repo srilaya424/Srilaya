@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-image: linear-gradient(to right,red,yellow,green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#container{
+    width: 400px;
+    height: 100px;
+    background-color: white;
+    border: 5px solid;
+    border-radius: 20px;
+}
+input{
+    width: 32%;
+    height: 100%;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+}

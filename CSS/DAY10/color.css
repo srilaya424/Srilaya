@@ -1,0 +1,23 @@
+div{
+    width:40% ;
+    height: 70px;
+    background-color: plum;
+    
+}
+body{
+    background-color: rosybrown;
+    background-color: rgb(228, 117, 117);
+}
+h1{
+    color: blue;
+    color: #605890;
+}
+body{
+    background-color: blueviolet;
+    background-color: rgba(134, 81, 134, 0.612);
+    background-color: #252228a0;
+    background-color: rgb(0, 0, 0);
+    background-color: rgb(41, 19, 19);
+    background-color: #110202;
+    background-color: hsla(0, 30%, 43%, 0.938);
+}

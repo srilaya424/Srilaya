@@ -1,0 +1,25 @@
+.blue{
+    color: blue;
+ }
+ #orange{
+    color: orange;
+ }
+ #gold{
+    color: gold;
+ }
+ 
+ #green{
+    color: green;
+ }
+#red{
+     color: red;
+ }
+ h1{
+    font-size: 80px;
+    float: left;
+ }
+ marquee{
+   /* backround-color:red*/
+    height: 800px;
+    width: 80px;
+ }

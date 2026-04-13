@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+#div1{
+    width: 100%;
+    height: 150px;
+    background-image: linear-gradient(to right, red,blue,purple,orange,green,skyblue,violet);
+    border: 5px solid;
+    border-radius: 80px;
+    font-size: 50px;
+    padding-left: 50px;
+    padding-top: 20px;
+    text-align: center;
+    background-position: 5000px;
+    background-size: 5000px;
+    transition:background-position 2s,color 2s,font-family 2s;
+}
+#div1:hover{
+    background-position: 0px;
+    color: blue;
+    font-family: cursive;
+}

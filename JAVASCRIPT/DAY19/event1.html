@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./event1.js" defer></script>
+</head>
+<body>
+    <!-- eg:1 -->
+     <button onclick="document.getElementById('dateandtime').innerHTML=Date()">The time is?</button>
+     <h3 id="dateandtime"></h3>
+     <!-- eg:2 -->
+      <button onclick="date()" id="time">The time</button>
+      <script>
+        function date(){
+            document.getElementById("time").innerHTML=Date();
+        }
+      </script>
+</body>
+</html>

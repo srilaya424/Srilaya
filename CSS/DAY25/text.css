@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+#div1{
+    
+    font-size: 50px;
+    text-align: center;
+    background-image: linear-gradient(to right, red,blue,purple,orange,green,skyblue,violet);
+    padding: 150px;
+    background-position: 5000px;
+    background-size: 5000px;
+    transition:background-position 3s;
+    -webkit-background-clip:text ;
+    color: transparent;
+}
+#div1:hover{
+    background-position: 0px;
+    font-size: 100px;
+     font-family: fantasy;
+}

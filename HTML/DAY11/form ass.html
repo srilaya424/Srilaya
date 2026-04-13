@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset style="width: 50%;border: 5px double;">
+        <legend><h2>Form</h2></legend>
+        <form action="https:/www.facebook.com">
+            <label for="name">Username:</label>
+            <input type="text" required id="name"min length="3"maxlength="15">
+            <br>
+
+            <label for="">Password:</label>
+            <input type="password"required autofocus> <br>
+
+            <label for="">DOB</label>
+            <input type="date" required max="2050-12-31" min="2001-01-01"><br>
+            <label for="">Mobile Number</label>
+            <input type="tel" required pattern="[0-9]{10}"><br>
+            <label for="">Email</label>
+            <input type="email"><br>
+            <label for="">Age</label>
+            <input type="number" min="18" max="30"><br>
+            <label for="">Gender</label>
+            <input type="radio" name="gen">Mele
+            <input type="radio" name="gen">Femele
+            <input type="radio" name="gen">Others<br>
+            <input type="submit" value="sign up">
+            <input type="reset" value="clear all">
+            
+
+    </fieldset>
+</body>
+</html>

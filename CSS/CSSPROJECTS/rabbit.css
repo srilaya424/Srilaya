@@ -1,0 +1,33 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: yellow;
+}
+img{
+    width: 300px;
+    /* height: 300px; */
+    transform: translate(1150px);
+    transition: all 5s;
+    float: left;
+    
+}
+#container{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border-radius: 100%;
+    /* float: left; */
+    margin-top: 5%;
+    position: relative;
+    z-index: 1;
+    transition-delay: 4s;
+}
+img:hover{
+    transform: translate(-110px);
+}
+#rabbit:hover #container{
+    background-color: gray;
+}

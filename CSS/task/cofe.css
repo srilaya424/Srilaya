@@ -1,0 +1,237 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}body{
+    width: 100vw;
+    height: 100vw;
+    background-color: rgb(51, 25, 25);
+}
+#box1{
+    margin-left: 400px;
+    width:800px ;
+    height: 200px;
+    /* background-color: beige; */
+}
+#heading{
+    margin-top: 100px;
+    margin-left: 200px;
+    width: 300px;
+    height: 40px;
+    /* background-color: aquamarine; */
+    font-size: 30px;
+   text-align: center;
+   color: white
+}
+#hp{
+    margin-left: 200px;
+    width: 300px;
+    height: 20px;
+    /* background-color: rgb(127, 255, 161); */
+    font-size: 15px;
+    text-align:center ;
+    margin-top: 0px;
+    color: white;
+}
+#buttondiv{
+    margin-top: 20px;
+    width: 800px;
+    height: 100px;
+    /* background-color: bisque; */
+    display: flex;
+    color: white
+}
+a{
+    margin-top: 30px;
+    margin-left: 80px;
+   font-size: 20px;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: wheat;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 5px;
+    color: black
+}
+#coffevideo{
+    width: 100%;
+    height: 450px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+}
+video{
+    width: 1100px;
+    height: 450px;
+}
+#menu,#today{
+    margin-top: 20px;
+    width: 100%;
+    height: 40px;
+    text-align: center;
+    color: white;
+}
+#menuimagebox{
+    width: 90%;
+    height: 1000px;
+    /* background-color: blueviolet; */
+    border-radius: 20px;
+    margin-left: 100px;
+}
+#imgbox0 ,#tdp {
+     width: 90%;
+    height: 500px;
+    /* background-color: rgb(43, 226, 217); */
+    border-radius: 20px;
+    margin-left: 60px;
+    display: flex;
+    
+}
+.imgdiv1{
+    margin-top: 10px;
+     width: 320px;
+    height: 450px;
+    background-color: wheat;
+    border-radius: 20px;
+    margin-left: 90px;
+}
+#imgbox2{
+    margin-top: 10px;
+     width: 90%;
+    height: 500px;
+    /* background-color: rgb(226, 122, 43); */
+    border-radius: 20px;
+    margin-left: 50px;
+}
+#imgdiv4{
+  margin-left: 520px;
+}
+img{
+    margin-top: 10px;
+    margin-left: 20px;
+     width: 280px;
+    height: 330px;
+    border-radius: 20px;
+}
+.ctype{
+    margin-left: 30px;
+}
+.cptype{
+     margin-left: 30px;
+
+}
+.bid{
+    margin-top: 5px;
+    margin-left:50px ;
+    width: 200px;
+    height: 30px;
+    background-color: rgb(190, 154, 87);
+    border-radius: 10px;
+}
+.cg{
+    margin-top: 40px;
+    margin-left: 50px;
+    width: 280px;
+    height: 330px;
+    border-radius: 20px;
+}
+#cg1{
+    margin-left: 550px;
+}
+#Contact {
+    margin-left: 300px;
+    width:800px ;
+    height: 120px;
+    background-color:rgb(215, 94, 94);
+    border-radius: 20px;
+}#Contactpara {
+    padding-top: 30px;
+    color: white;
+    font-size: 20px;
+    padding-left: 300px;
+}
+#cafearoma{
+    margin-top: 20px;
+    width: 100%;
+    height: 40px;
+    text-align: center;
+    color: white;
+}
+#aca{
+     margin-left: 200px;
+    width:1100px ;
+    height: 150px;
+    background-color:rgb(215, 94, 94);
+    border-radius: 20px;
+}
+#cafearomapara{
+    width: 800px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 200px;
+}
+#cr{
+     width: 1200px;
+    height: 200px;
+    background-color: rgb(187, 229, 147);
+    margin-left: 150px;
+    display: flex;
+    border-radius: 20px;
+
+}
+.sb{
+   padding-top: 20px;
+     width: 300px;
+    height: 80px;
+    background-color: rgb(227, 227, 172);
+    margin: 50px;
+    text-align: center;
+    border-radius: 20px;
+}
+#Review{
+    font-size: 20px;
+}
+#Address{
+    margin-top: 10px;
+    margin-left: 420px;
+      width: 600px;
+    height: 200px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+}
+#cad{
+   
+    margin-left: 200px;
+    font-size: 30px;
+}
+#Addresspara{
+    padding-top: 15px;
+     margin-left: 40px;
+    width: 500px;
+    height: 100px;
+    border-radius: 20px;
+    background-color:wheat;
+    text-align: center;
+}
+#socialmedia{
+    width: 100%;
+    height: 100px;
+    border-radius: 20px;
+    /* background: teal; */
+    display: flex;
+}
+.sm{
+     margin-top: 30px;
+    margin-left: 160px;
+   font-size: 20px;
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: wheat;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 5px;
+    color: black;
+
+}

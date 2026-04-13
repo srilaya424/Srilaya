@@ -1,0 +1,67 @@
+#grandfather{
+    width: 100%;
+    height: 700px;
+    background-color: aqua;
+    border: 5px solid black;
+}
+#father,#babai{
+    width: 48%;
+    height:80% ;
+    background-color: yellow;
+    float: left;
+    border: 5px solid black;
+}
+#babai{
+    background-color: orange;
+}
+#sibling,#you,#cousin1,#cousin2{
+    width: 45%;
+    height: 80%;
+    background-color: pink;
+    float: left;
+    border: 5px solid black;
+}
+#you{
+    background-color: skyblue;
+}
+#sibling{
+    background-color: hotpink;
+}
+#cousin1{
+    background-color: greenyellow;
+}
+#cousin2{
+    background-color: cadetblue;
+}
+/*desendant selector */
+/*#grandfather #father{
+    background-color: aquamarine;
+}
+#grandfather #babai{
+    background-color: lawngreen;
+}
+#grandfather #sibling,#you,#cousin1,#cousin2{
+    background-color: violet;
+}
+#father #sibling,#you{
+    background-color: lightcoral;
+}
+#babai #cousin1,#cousin2{
+    background-color: skyblue;
+}
+
+/* the css child combinator(>) is used to select elements that are direct children of a specified parent.*/
+
+#grandfather>#father,#babai{
+    background-color: darkgrey;
+    color: white;
+}
+#father>#sibling,#you{
+    background-color: skyblue;
+    color: black;
+}
+#babai>#cousin1,#cousin2{
+    background-color: hotpink;
+    color: black;
+}
+

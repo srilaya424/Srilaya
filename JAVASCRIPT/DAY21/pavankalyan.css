@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-image: linear-gradient(750deg,black,red);
+    display: flex;
+    justify-content: center;
+    margin-top: 300px;
+    
+}
+#container{
+    width: 900px;
+    height: 800px;
+    border: 5px solid white;
+    background-image: url(../../ASSERTS/IMAGES/pavankalyan.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    /* align-items: center; */
+}
+/* input{
+    margin-top: 450px;
+} */
+#horizontal{
+    position: absolute;
+    margin-top: 1000px;
+    margin-right: 400px;
+    width: 250px;
+}
+#vertical{
+    position: absolute;
+    margin-top: 1000px;
+    width: 250px;
+    rotate: 90deg;
+    margin-left: 100px;
+}

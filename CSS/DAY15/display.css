@@ -1,0 +1,56 @@
+div{
+    background-color: hotpink;
+    font-size: 60px;
+    width: 300px;
+    height: 200px;
+    border: 5px solid;
+    display: block;
+    display: inline;
+    display: inline-block;
+}
+#block2{
+    background-color: skyblue;
+    /* display: none; */
+}
+#block3{
+    background-color: darksalmon;
+}
+h1{
+    background-color: skyblue;
+    width: 40%;
+    height: 150px;
+    font-size: 50px;
+    border: 5px solid;
+    display: block;
+    display: inline;
+    display: inline-block;
+}
+#head2{
+    background-color: limegreen;
+}
+#head3{
+    background-color: lightslategray;
+    /* display: none; */
+
+}
+span{
+    background-color: aquamarine;
+    width: 700px;
+    height: 200px;
+    font-size: 50px;
+    border: 10px double;
+    display: block;
+    display: inline;
+    display: inline-block;
+}
+
+a{
+    font-size: 80px;
+    background-color: chartreuse;
+    border: 5px dashed;
+    width: 300px;
+    height: 200px;
+    display: inline;
+    display: block;
+    display: inline-block;
+}
